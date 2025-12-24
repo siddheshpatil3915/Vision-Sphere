@@ -1,0 +1,39 @@
+name: qrcode_scanner_generator
+description: "A new Flutter project."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.10.3
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  audioplayers: ^5.2.1
+  cupertino_icons: ^1.0.8
+
+
+  qr_flutter: ^4.0.0
+  mobile_scanner: ^5.1.1
+
+
+  camera: ^0.11.0
+  google_mlkit_text_recognition: ^0.13.0
+
+  path_provider: ^2.1.5
+
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/image/scanbg.jpg
+
+    - assets/sounds/scan_beep.mp3
